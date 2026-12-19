@@ -14,118 +14,53 @@ const PhoneIcon = () => <svg className="w-6 h-6 mr-3" fill="none" stroke="curren
 // --- DATOS CENTRALIZADOS DEL PORTAFOLIO ---
 const PERSONAL_DATA = {
     name: "Rodrigo Flores",
-    jobTitle: "Ingeniero en Sistemas",
+    jobTitle: "Ingeniero en Sistemas · Full Stack",
     hero: {
-        headline: "Construyo aplicaciones web escalables, eficientes y las entrego a tiempo.",
-        subtext: "Experto en desarrollo Full Stack, tecnologías móviles y optimización de proyectos con enfoque en la eficiencia y la responsabilidad.",
+        headline: "Construyo aplicaciones web y móviles completas: del frontend cuidado al backend, la base de datos y el despliegue.",
+        subtext: "Ingeniero en Sistemas full stack con sistemas reales en producción: POS, CRM, ERP, reservas y paneles de datos. Rápidos, seguros y agradables de usar.",
     },
     keySkills: [
-        { title: 'Desarrollo Full Stack', description: 'Dominio de C#, PHP, JavaScript/React, HTML y CSS/Tailwind para soluciones web y móviles.', Icon: ZapIcon },
-        { title: 'Ingeniería de BBDD', description: 'Manejo de arquitecturas robustas y bases de datos: SQL (MySQL, Server, Oracle), Supabase y Firebase.', Icon: CodeIcon },
+        { title: 'Desarrollo Full Stack', description: 'React, Next.js, Vue y Angular en el frontend; Laravel, C#/.NET, Django y Node en el backend; Flutter y React Native en móvil.', Icon: ZapIcon },
+        { title: 'Ingeniería de BBDD', description: 'Diseño de bases de datos y arquitecturas robustas: MySQL, SQL Server, PostgreSQL, Supabase y Firebase.', Icon: CodeIcon },
         { 
-            title: 'Responsabilidad y Entrega', 
-            description: 'Compromiso total con la calidad, la planificación y el cumplimiento riguroso de todos los plazos de entrega.', 
+            title: 'Calidad, IA y Entrega', 
+            description: 'Desarrollo asistido por IA con agentes (Claude, Antigravity, Codex y Cursor), pruebas y entregas puntuales con código limpio.', 
             Icon: CheckCircleIcon
         },
     ],
     about: {
         bioTitle: "Mi Historia y Visión Profesional",
         bioContent: [
-            "Soy Rodrigo, un joven Ingeniero en Sistemas de 23 años, oriundo de Tarija, Bolivia. Mi motor es la creación de soluciones digitales eficientes y escalables.",
-            "Soy un profesional responsable con un historial comprobado de entrega de proyectos a tiempo Estoy profundamente interesado en asumir nuevos desafíos profesionales y estoy abierto a nuevas experiencias que me permitan aplicar mis conocimientos de desarrollo Full Stack y BBDD.",
-            "Además de mis habilidades técnicas, poseo un nivel de inglés alto lo cual me permite colaborar en entornos internacionales y acceder a la documentación más reciente del sector.",
-        ],
-        avatarUrl: 'https://placehold.co/300x300/1e1e40/ffffff?text=RODRIGO',
+            "Soy Rodrigo, Ingeniero en Sistemas graduado de la Universidad Privada Domingo Sabio, oriundo de Tarija, Bolivia. Creo soluciones digitales eficientes, escalables y con muy buena experiencia de usuario.",
+            "Trabajo full stack: frontend con React, Next.js, Vue y Angular; backend con Laravel, C#/.NET, Django y Node; móvil con Flutter y React Native; datos con MySQL, SQL Server, Supabase y Firebase.",
+            "Integro IA en mi forma de construir software: trabajo con agentes de código como Claude Code, Google Antigravity (plan Pro), OpenAI Codex / ChatGPT y Cursor (plan de pago) para diseñar, probar y revisar más rápido. Hablo inglés a nivel alto y trabajo cómodo en equipos internacionales.",
+        ],
+        avatarUrl: '',
     },
-    projects: [
-        { 
-            // 🏆 CAMBIO AQUÍ: Usamos un nombre más claro para la generación del slug
-            title: 'Clini Book Appointment', 
-            category: 'App de Citas Médicas', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=CliniBook',
-            description: 'Sistema de agendamiento y gestión de citas médicas online, mejorando la eficiencia de clínicas. Implementa notificaciones y recordatorios automatizados.',
-            stack: 'React, Node.js, MySQL',
-            demoUrl: 'https://demo.clinicbook.com',
-            repoUrl: 'https://github.com/rodrigo/clinicbook-repo'
-        },
-        { 
-            title: 'EduFlowAcademy', 
-            category: 'Plataforma Educativa', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=EduFlow',
-            description: 'Plataforma completa para la gestión de cursos, alumnos y contenidos educativos, con módulos de evaluación y seguimiento de progreso.',
-            stack: 'PHP Laravel, HTML, CSS/Tailwind, MySQL',
-            demoUrl: 'https://demo.eduflow.com',
-            repoUrl: 'https://github.com/rodrigo/eduflow-repo'
-        },
-        { 
-            title: 'FitTrackPro', 
-            category: 'Seguimiento Fitness', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=FitTrack',
-            description: 'Aplicación para seguimiento de rutinas de ejercicio, calorías y progreso físico. Enfocado en la interfaz móvil y sincronización en tiempo real.',
-            stack: 'React Native, Firebase',
-            demoUrl: 'https://demo.fittrackpro.com',
-            repoUrl: 'https://github.com/rodrigo/fittrackpro-repo'
-        },
-        { 
-            title: 'MobiPayWallet', 
-            category: 'Billetera Móvil / FinTech', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=MobiPay',
-            description: 'Demostración de una billetera digital con funciones de transferencia, pago de servicios y historial de transacciones, enfocada en la seguridad.',
-            stack: 'React, C#, SQL Server',
-            demoUrl: 'https://demo.mobipaywallet.com',
-            repoUrl: 'https://github.com/rodrigo/mobipaywallet-repo'
-        },
-        { 
-            title: 'StockWisePharmacy', 
-            category: 'Sistema de Inventario (Farmacia)', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=StockWise',
-            description: 'Sistema de inventario avanzado para farmacias, incluyendo gestión de caducidad, reportes de ventas y alertas de stock bajo. Es un sistema empresarial.',
-            stack: 'C#, ASP.NET, SQL Server',
-            demoUrl: 'https://demo.stockwise.com',
-            repoUrl: 'https://github.com/rodrigo/stockwise-repo'
-        },
-        { 
-            title: 'SynapseAnalyticsDashboard', 
-            category: 'Dashboard de Análisis', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=Synapse+Analytics',
-            description: 'Panel de control interactivo para visualizar métricas de negocio con gráficos D3.js y filtros en tiempo real, ideal para la toma de decisiones.',
-            stack: 'React, D3.js, API REST',
-            demoUrl: 'https://demo.synapseanalytics.com',
-            repoUrl: 'https://github.com/rodrigo/synapseanalytics-repo'
-        },
-        { 
-            title: 'TastyOrderDelivery', 
-            category: 'App de Pedidos y Delivery', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=TastyOrder',
-            description: 'Aplicación para pedir comida a domicilio, con interfaces separadas para cliente, restaurante y repartidor, todo sincronizado con Supabase.',
-            stack: 'React/Next.js, Supabase',
-            demoUrl: 'https://demo.tastyorder.com',
-            repoUrl: 'https://github.com/rodrigo/tastyorder-repo'
-        },
-        { 
-            title: 'veritasnewsportal',
-            category: 'Portal de Noticias', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=Veritas+News',
-            description: 'Un portal de noticias rápido y moderno con sistema de administración de contenido (CMS) personalizado y publicación ágil de artículos.',
-            stack: 'PHP, CMS Personalizado, MySQL',
-            demoUrl: 'https://demo.veritasnews.com',
-            repoUrl: 'https://github.com/rodrigo/veritasnews-repo'
-        },
-        { 
-            title: 'VirtualShop', 
-            category: 'Plataforma E-commerce', 
-            image: 'https://placehold.co/600x400/281c5a/ffffff?text=VirtualShop',
-            description: 'Una tienda online (e-commerce) completa con carrito de compras, checkout simulado y gestión de productos, utilizando Redux para el estado.',
-            stack: 'React, Redux, API Externa',
-            demoUrl: 'https://demo.virtualshop.com',
-            repoUrl: 'https://github.com/rodrigo/virtualshop-repo'
-        },
-    ],
+    projects: [
+        { title: 'BarberClub', category: 'Barberías · Citas y cobros', description: 'Agenda por barbero, reserva online sin login, seña con QR y recordatorios por WhatsApp.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://barberclub-sigma.vercel.app', from: '#b91c1c', to: '#1e3a8a' },
+        { title: 'GastroMaster POS', category: 'Restaurantes · Comandero y cocina', description: 'Pedidos desde la mesa, pantalla de cocina (KDS) en tiempo real y caja con cobro QR.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://gastromaster-pos.vercel.app', from: '#ea580c', to: '#7c2d12' },
+        { title: 'MediSync Clinic', category: 'Salud · Clínicas y consultorios', description: 'Agenda sin choques, ficha clínica y caja sincronizadas, con avisos a pacientes.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://medisync-clinic-azure.vercel.app', from: '#0891b2', to: '#164e63' },
+        { title: 'FitFlow Club', category: 'Gimnasios · Socios y acceso', description: 'Control de socios y membresías: semáforo de acceso, renovación con QR y reportes.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://fitflow-club.vercel.app', from: '#65a30d', to: '#1a2e05' },
+        { title: 'FixFlow Track', category: 'Talleres · Órdenes de trabajo', description: 'Recepción con fotos, tablero Kanban para el técnico y aviso al cliente cuando queda lista.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://fixflow-track.vercel.app', from: '#d97706', to: '#78350f' },
+        { title: 'FarmaControl POS', category: 'Farmacias · Punto de venta', description: 'Punto de venta e inventario con lotes, vencimientos y alertas de stock bajo.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://farmacontrol-pos.vercel.app', from: '#059669', to: '#064e3b' },
+        { title: 'CRM de Ventas', category: 'Ventas · Pipeline', description: 'Pipeline visual de oportunidades, clientes, tareas y avisos de seguimiento por WhatsApp.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://crm-mu-eight-24.vercel.app', from: '#ca8a04', to: '#1c1917' },
+        { title: 'ERP Comercial', category: 'Pymes · Gestión comercial', description: 'Inventario con kardex, ventas, compras, cobros, gastos e impuestos para pymes.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://erp-ten-chi-66.vercel.app', from: '#4f46e5', to: '#1e1b4b' },
+        { title: 'PMS Hotelero', category: 'Hotelería · Reservas', description: 'Reservas, calendario de habitaciones, housekeeping y cobros para hostales y hoteles.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://pms-gamma-henna.vercel.app', from: '#7c3aed', to: '#2e1065' },
+        { title: 'Dulce Encanto', category: 'Pastelería · Pedidos por encargo', description: 'Catálogo, pedidos con anticipación, POS y generador de catálogos en PDF.', stack: 'Next.js, TypeScript, Supabase, Tailwind', url: 'https://baker-six-delta.vercel.app', from: '#db2777', to: '#500724' },
+        { title: 'Flotas Tarija', category: 'Transporte · Pasajes de bus', description: 'Búsqueda de salidas interprovinciales por empresa, horario y precio.', stack: 'Next.js, TypeScript, Tailwind', url: 'https://flotas-pi.vercel.app', from: '#0ea5e9', to: '#0c4a6e' },
+        { title: 'Virtual Shopping', category: 'E-commerce · Multi-tienda', description: 'Plataforma multi-tenant de tiendas virtuales con catálogos públicos, pedidos y POS.', stack: 'React, TypeScript, Vite, Supabase', url: 'https://virtual-shopping-five.vercel.app', from: '#9333ea', to: '#3b0764' },
+        { title: 'Encanto', category: 'Regalos · Peluches con NFC', description: 'Peluches con chip NFC que abren una página personalizada con mensaje, fotos, video y canción.', stack: 'Next.js, TypeScript, Supabase', url: 'https://encanto-taupe.vercel.app', from: '#f43f5e', to: '#4c0519' },
+        { title: 'MobiPay Wallet', category: 'FinTech · Billetera móvil', description: 'Maqueta interactiva de billetera digital: transferencias, pago de servicios e historial.', stack: 'React, TypeScript, Tailwind', url: '/portfolio/mobipaywallet', from: '#14b8a6', to: '#134e4a' },
+        { title: 'EduFlow Academy', category: 'Educación · Plataforma de cursos', description: 'Maqueta interactiva de gestión de cursos, alumnos y seguimiento de progreso.', stack: 'React, TypeScript, Tailwind', url: '/portfolio/eduflowacademy', from: '#3b82f6', to: '#172554' },
+        { title: 'Synapse Analytics', category: 'Datos · Dashboard', description: 'Panel de métricas con gráficos interactivos y filtros.', stack: 'React, TypeScript, Recharts', url: '/portfolio/synapseanalyticsdashboard', from: '#8b5cf6', to: '#2e1065' },
+        { title: 'Veritas News', category: 'Medios · Portal de noticias', description: 'Maqueta de portal de noticias con panel de publicación de artículos.', stack: 'React, TypeScript, Tailwind', url: '/portfolio/veritasnewsportal', from: '#64748b', to: '#0f172a' },
+    ],
     contact: {
         email: "floresrodrigo905@gmail.com",
         phone: "+591 77872032",
-        linkedinUrl: "https://linkedin.com/in/tu_perfil",
-        ctaText: "¡Hablemos de tu próximo proyecto en Bolivia o en el exterior!",
+        linkedinUrl: "https://www.linkedin.com/in/rodrigo-flores-53a04b387/",
+        ctaText: "Hablemos de tu próximo proyecto, en Bolivia o en el exterior.",
     }
 };
 
@@ -173,16 +108,7 @@ const AboutSection: React.FC = () => (
             <div className="flex flex-col lg:flex-row items-center justify-center gap-12 text-left">
                 {/* Avatar */}
                 <div className="shrink-0">
-                    <img
-                        src={PERSONAL_DATA.about.avatarUrl}
-                        alt="Foto de Perfil"
-                        className="w-48 h-48 object-cover rounded-full mx-auto mb-4 border-8 border-purple-500 shadow-2xl"
-                        onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
-                            const target = e.target as HTMLImageElement;
-                            target.onerror = null;
-                            target.src = 'https://placehold.co/300x300/1e1e40/ffffff?text=RODRIGO';
-                        }}
-                    />
+                    <div className="w-48 h-48 rounded-full mx-auto mb-4 border-8 border-purple-500 shadow-2xl bg-gradient-to-br from-purple-600 to-indigo-800 flex items-center justify-center text-6xl font-extrabold text-white">RF</div>
                     <h3 className="text-2xl font-bold text-center mt-4">{PERSONAL_DATA.name}</h3>
                 </div>
 
@@ -268,51 +194,37 @@ const ContactSection: React.FC = () => {
 // ----------------------------------------------------------------------
 // 🏆 SECCIÓN PORTAFOLIO MODIFICADA: Ahora usa <Link> de React Router 🏆
 // ----------------------------------------------------------------------
+const CardInner: React.FC<{ item: { title: string; category: string; description: string; stack: string; from: string; to: string }; external: boolean }> = ({ item, external }) => (
+    <>
+        <div className="h-40 flex items-center justify-center" style={{ background: `linear-gradient(135deg, ${item.from}, ${item.to})` }}>
+            <span className="text-5xl font-extrabold text-white/90 tracking-tight select-none">{item.title.split(' ').map((w: string) => w[0]).join('').slice(0, 3)}</span>
+        </div>
+        <div className="bg-indigo-950/80 p-6 flex flex-col gap-2 flex-1">
+            <span className="inline-block text-xs font-semibold text-purple-300 bg-purple-900/50 px-2 py-1 rounded-full self-start">{item.category}</span>
+            <h3 className="text-xl font-extrabold text-white">{item.title}</h3>
+            <p className="text-sm text-indigo-200">{item.description}</p>
+            <p className="text-xs text-indigo-400 mt-1">{item.stack}</p>
+            <p className="text-sm font-semibold text-purple-300 mt-auto pt-2">{external ? 'Abrir demo en vivo \u2197' : 'Ver maqueta \u2192'}</p>
+        </div>
+    </>
+);
+
 const PortfolioSection: React.FC = () => (
-    <section id="portfolio" className="py-20">
-        <h2 className="text-4xl font-bold text-center text-white mb-12">Mis 9 Proyectos Destacados</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {PERSONAL_DATA.projects.map((item: {
-  title: string;
-  category: string;
-  image: string;
-  description: string;
-  stack: string;
-  demoUrl: string;
-  repoUrl: string;
-}, index: number) => {
-                // Generamos el slug para el path: /portfolio/slug-del-proyecto
-                // Limpiamos el título y lo convertimos a minúsculas para que coincida con App.tsx
-                const projectSlug = item.title.toLowerCase().replace(/[^a-z0-9]/g, ''); 
-                
-                return (
-                    <Link // 👈 USAMOS <Link> EN LUGAR DE <div>
-                        key={index}
-                        to={`/portfolio/${projectSlug}`} // 👈 RUTA COMPLETA DEFINIDA EN APP.TSX
-                        className="relative overflow-hidden rounded-xl shadow-2xl group cursor-pointer transform hover:scale-[1.02] transition-transform duration-300 block"
-                    >
-                        {/* Imagen del proyecto */}
-                        <img
-                            src={item.image}
-                            alt={item.title}
-                            className="w-full h-64 object-cover filter brightness-75 group-hover:brightness-100 transition-all duration-500"
-                            onError={(e: React.SyntheticEvent<HTMLImageElement>) => {
-                              const target = e.target as HTMLImageElement;
-                              target.onerror = null;
-                              target.src = item.image;
-                            }}
-                        />
-                        {/* Overlay de información */}
-                        <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-6 group-hover:bg-black/40 transition-colors">
-                            <span className="inline-block text-sm font-semibold text-purple-300 bg-purple-900/50 px-2 py-1 rounded-full mb-2 self-start">{item.category}</span>
-                            <h3 className="text-xl font-extrabold text-white">{item.title}</h3>
-                            <p className="text-sm text-indigo-200 mt-1 opacity-100 transition-opacity">Ver detalles &rarr;</p> 
-                        </div>
-                    </Link>
-                );
-            })}
-        </div>
-    </section>
+    <section id="portfolio" className="py-20">
+        <h2 className="text-4xl font-bold text-center text-white mb-4">Mis {PERSONAL_DATA.projects.length} Proyectos Destacados</h2>
+        <p className="text-center text-indigo-300 mb-12 max-w-2xl mx-auto">Demos en vivo con datos de ejemplo: entra con los botones de acceso demo de cada login y explora.</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {PERSONAL_DATA.projects.map((item: { title: string; category: string; description: string; stack: string; url: string; from: string; to: string }) => {
+                const external = item.url.startsWith('http');
+                const cls = 'flex flex-col overflow-hidden rounded-xl shadow-2xl border border-indigo-800 transform hover:scale-[1.02] transition-transform duration-300';
+                return external ? (
+                    <a key={item.title} href={item.url} target="_blank" rel="noopener noreferrer" className={cls}><CardInner item={item} external /></a>
+                ) : (
+                    <Link key={item.title} to={item.url} className={cls}><CardInner item={item} external={false} /></Link>
+                );
+            })}
+        </div>
+    </section>
 );
 
 
